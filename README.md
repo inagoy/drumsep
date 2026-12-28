@@ -1,4 +1,22 @@
 # drumsep
+## DrumSep 2 · Commercial inquiries
+
+I'm developing DrumSep 2, a separately trained model that splits a drum track
+into kick, snare, cymbals and toms. I'm looking for audio developers interested
+in a private listening test and potential commercial integration.
+
+Email **inagoi.audio@gmail.com** with your product, the exact model you tested,
+where inference would run (your servers or users' devices), expected usage
+and launch timeline. Please don't send audio yet.
+
+## Original DrumSep · Hybrid Demucs (2022)
+
+The code in this repository is MIT-licensed. The original model weights
+(`49469ca8.th`) were distributed separately. While I review the licensing
+history of that checkpoint, I'm not granting additional permissions for it.
+This notice does not change any existing rights.
+
+
 Drum separation based on a [Hybrid Demucs](https://github.com/facebookresearch/demucs) model. <br />
 Code to facilitate access to the model presented in the thesis "Separación de fuentes  en grabaciones de batería mediante aprendizaje automático" (2022).
 
