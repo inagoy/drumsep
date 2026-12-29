@@ -23,9 +23,9 @@ The code in this repository is licensed under the MIT License.
 The original pretrained model weights (`49469ca8.th`) were
 distributed separately.
 
-I'm currently not granting commercial permissions for the original checkpoint. This notice does not modify any existing rights.
+I'm not granting commercial permissions for the original checkpoint. This notice does not modify any existing rights.
 
-For future commercial applications, I encourage you to get in
+For commercial applications, I encourage you to get in
 touch regarding DrumSep 2.
 
 
